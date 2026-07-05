@@ -1,0 +1,56 @@
+*{
+    margin: 0px;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(./images/background)
+}
+@font-face {
+    font-family:bungee ;
+    src: url(./font/Bungee-Regular.ttf);
+}
+.welcome{
+    text-transform: uppercase;
+}
+.welcome h1{
+    font-family:bungee ;
+    color: #E3085D;
+}
+.submit button{
+    background-color: #E3085D;
+}
+.submit button:hover{
+    interest-delay: 0s;
+}
+.submit button a:hover{
+    interest-delay: 0s;
+    color: #E3085D;
+}
+.submit button a{
+    text-decoration: none;
+    color: white;
+}
+.submit form{
+    background-color: antiquewhite;
+}
+.submit{
+    margin-top: 70px;
+}
+.container{
+    animation-name: animation;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-delay: 0.5s;
+}
+
+
+@keyframes animation{
+    0%{
+        transform: translateX(-200px);
+
+    }
+    100%{
+        transform: translateX(0px);
+    }
+}

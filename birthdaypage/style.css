@@ -1,0 +1,84 @@
+body{
+    background-image: url(../images/bluebg.jpg);
+}
+@font-face {
+    font-family: bungee;
+    src: url(../font/Bungee-Regular.ttf);
+}
+.wish p{
+    text-transform: capitalize;
+    word-wrap:break-word;
+    text-align: center;
+}
+.wish{
+    font-family: bungee;
+    color: antiquewhite;
+    text-shadow: 2px 2px black;
+}
+.girl img{
+    position: absolute;
+    top: 70px;
+}
+.girl{
+    margin: 40px;
+    width: 340px;
+    height: 500px;
+    background-color:white;
+    box-shadow: 2px 2px 5px black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.wish{
+    text-align: center;
+}
+.wish p{
+    word-wrap: break-word;
+}
+.wishbox{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+.bow{
+    position: absolute;
+    top: 0%;
+    left: 37%;
+    transform: rotate(-40deg);
+}
+.flowers{
+    position: absolute;
+    top: 30%;
+    left: 20%;
+}
+.ball{
+    position: absolute;
+    top: 10%;
+    right: 25%;
+}
+.cake{
+    position: absolute;
+    top: 50%;
+    right: 20%;
+    transform: rotate(30deg);
+}
+.HAPPY{
+    animation-name: animation;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-delay: 0.5s;
+}
+
+
+@keyframes animation{
+    0%{
+        transform: translateX(-200px);
+
+    }
+    100%{
+        transform: translateX(0px);
+    }
+}

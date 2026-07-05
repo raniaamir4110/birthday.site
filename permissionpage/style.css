@@ -1,0 +1,52 @@
+body{
+    background-image: url(../images/background);
+}
+@font-face {
+    font-family: milkyway;
+    src: url(../font/Milkyway\ DEMO.ttf);
+}
+body{
+    font-family: milkyway;
+    color: white;
+    text-shadow: 2px 2px black;
+    font-size: 25px;
+}
+.permission{
+    padding:40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+button a{
+    font-family: milkyway;
+    color: antiquewhite;
+    text-decoration: none;
+    font-size: large;
+}
+.permission button{
+    background-color: #E3085D;
+    color: aliceblue;
+    width: 150px;
+    height: 6vh;
+    border: none;
+    border-radius: 70px 70px 70px 70px;
+}
+.permission{
+    animation-name: animation;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-delay: 0.5s;
+}
+
+
+@keyframes animation{
+    0%{
+        transform: translateX(-200px);
+
+    }
+    100%{
+        transform: translateX(0px);
+    }
+}
